@@ -1,6 +1,6 @@
 # Ronald Chan
 
-I work in residential property valuation in Ontario and build tools for data analysis, applied AI, and business workflows. I completed an MSc in Data Science at the University of London.
+I’m a freelance developer and entrepreneur. I build tools for data analysis, applied AI, and business workflow automation. I completed an MSc in Data Science at the University of London.
 
 ## Selected projects
 
